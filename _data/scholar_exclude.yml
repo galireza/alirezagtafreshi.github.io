@@ -1,0 +1,7 @@
+# Google Scholar articles to leave off the papers page.
+# Each entry is the article ID: the part after "USERID:" in the article's
+# Scholar link (citation_for_view=yUTGv4UAAAAJ:<ID>).
+
+# Duplicate Scholar entry for "Unbalanced selection" (Phil. Trans. B, 2022),
+# listed with a shortened title. Merging it in Scholar also works.
+- 9yKSN-GCB0IC
